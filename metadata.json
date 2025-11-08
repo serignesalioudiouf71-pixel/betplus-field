@@ -1,0 +1,7 @@
+{
+  "name": "BetPlus Field",
+  "description": "An offline-first PWA for geotechnical and hydrogeological data collection, management, and reporting, designed for BETPLUS S.A.S. This application facilitates robust field data entry, GIS integration, sample tracking, and automated report generation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
